@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body.bg-color {
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+@font-face {
+  font-family: figtree-bold;
+  src: url(/blog-cart/fonts/Figtree-ExtraBold.ttf);
+}
+@font-face {
+  font-family: figtree-medium;
+  src: url(/blog-cart/fonts/Figtree-Medium.ttf);
+}
+.card-wrapper {
+  position: relative;
+}
+.shadow-layer {
+  width: 455px;
+  height: 660px;
+  position: absolute;
+  background: hsl(0, 0%, 7%);
+  border-radius: 10px;
+  z-index: -1;
+  transform: translate(-0.01%, -0.01%);
+}
+.card {
+  background-color: white;
+  width: 450px;
+  height: 650px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-width: 10px;
+  border-color: black;
+}
+.blog-img {
+  margin-top: -50px;
+}
+.blog-img img {
+  border-radius: 10px 10px 0 0;
+}
+
+.content {
+  margin-top: -50px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.content button {
+  font-family: figtree-bold;
+  padding: 8px;
+  font-size: 1rem;
+  font-weight: 800;
+  color: hsl(0, 0%, 7%);
+  background-color: hsl(47, 88%, 63%);
+  border-radius: 4px;
+  border-width: 0px;
+}
+.content h1 {
+  color: hsl(0, 0%, 7%);
+
+  margin-top: 10px;
+  font-family: figtree-bold;
+  font-size: 2rem;
+}
+.content p {
+  margin-top: 10px;
+  color: hsl(0, 0%, 42%);
+  font-family: figtree-medium;
+  line-height: 1.5rem;
+}
+.profile-card {
+  display: flex;
+  flex-direction: row;
+  padding-top: 10px;
+}
+figcaption {
+  margin-left: 15px;
+  font-family: figtree-medium;
+  color: hsl(0, 0%, 7%);
+  align-self: center;
+}
+/* ========== 📱 MOBILE (max-width: 375px) ========== */
+/* Rules inside apply to screens 375px and below */
+@media (max-width: 375px) {
+  main {
+    padding: 100px;
+  }
+}
